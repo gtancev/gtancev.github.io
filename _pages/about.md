@@ -30,7 +30,7 @@ Outside of work, I pursue travel, photography, writing, and sports—activities 
 
 **G. Tancev**, "When Is Unsupervised Anomaly Detection Reliable Under Degradation? A Region-Based Theory of Detectability for Industrial Monitoring," preprint, 2026.
 
-**G. Tancev**, "What 'AI-Discovered' Means in the Clinic: An Audit of 106 AI-Derived Drug Candidates," preprint, 2026.
+**G. Tancev**, "What 'AI-Discovered' Means in the Clinic: An Audit of 107 AI-Derived Drug Candidates," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/417809139_What_AI-Discovered_Means_in_the_Clinic_An_Audit_of_107_AI-Derived_Drug_Candidates).
 
 **G. Tancev**, "Governing Large Language Models in Regulated Pharmaceutical Environments: A Risk Engineering Framework," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/404873511).
 
