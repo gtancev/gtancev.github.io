@@ -36,7 +36,7 @@ Outside of work, I pursue travel, photography, writing, and sports—activities 
 
 **G. Tancev**, "What 'AI-Discovered' Means in the Clinic: An Audit of 107 AI-Derived Drug Candidates," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/417809139_What_AI-Discovered_Means_in_the_Clinic_An_Audit_of_107_AI-Derived_Drug_Candidates).
 
-**G. Tancev**, "Governing Large Language Models in Regulated Pharmaceutical Environments: A Risk Engineering Framework," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/404873511).
+**G. Tancev**, "Governing Large Language Models in Regulated Pharmaceutical Environments: A Risk Engineering Framework," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/404873511_Governing_Large_Language_Models_in_Regulated_Pharmaceutical_Environments_A_Risk_Engineering_Framework).
 
 **G. Tancev**, "Performance Measurement of AI-Enabled Knowledge Architectures in Regulated Industries," preprint, 2026.
 
