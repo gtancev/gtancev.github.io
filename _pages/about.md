@@ -7,11 +7,14 @@ description: >-
 featured_image: /images/me/1.jpg
 seo:
   type: ProfilePage
+redirect_from:
+  - /research/
+  - /research
 ---
 
 ## Who am I?
 
-I received my PhD in engineering and have since worked across machine learning, reinforcement learning, lab automation, and **digital transformation in life sciences**, with a unifying interest in the conditions under which intelligent systems can operate reliably with appropriately calibrated human oversight in **regulated and high-stakes environments**. My work spans **pharmaceutical development**, **clinical research**, and **pharmaceutical manufacturing** alongside the practical application of **AI and machine learning**. An overview of this work is on the [Research](/research) page.
+I received my PhD in engineering and have since worked across machine learning, reinforcement learning, lab automation, and **digital transformation in life sciences**, with a unifying interest in the conditions under which intelligent systems can operate reliably with appropriately calibrated human oversight in **regulated and high-stakes environments**. My work spans **pharmaceutical development**, **clinical research**, and **pharmaceutical manufacturing** alongside the practical application of **AI and machine learning**.
 
 I studied chemical and bioengineering at **ETH Zurich** (BSc 2015, MSc 2017), completed an advanced degree in computer science with a major in machine intelligence at ETH Zurich (2023), and received my PhD in engineering from the **University of Portsmouth**. I have worked on process modeling and optimization and on data analytics in pharmaceutical manufacturing at **Novartis**, on medical device development and clinical data science at the **University Children's Hospital Basel**, and on measurement science and machine-learning calibration of sensor systems at the **Swiss Federal Institute of Metrology (METAS)**.
 
@@ -21,62 +24,56 @@ Colleagues describe me as curious, creative, and intellectually rigorous. I thri
 
 Outside of work, I pursue travel, photography, writing, and sports—activities that mirror my inclination to explore, observe, and understand the world from multiple angles.
 
+## Research
+
+My work asks one question at five levels: under what conditions can intelligent systems operate reliably, with appropriately calibrated human oversight, in regulated and high-stakes environments? It started with machine-learning calibrated sensors in metrology and now spans the pharmaceutical value chain, from drug discovery and chemistry, manufacturing and controls (CMC) to manufacturing, supply and quality. Together, the five levels are the building blocks of a decision-ready operating model: trustworthy data, monitoring that notices failure, decisions that can be checked, an organization redesigned around them, and evidence that they work.
+
+### 1. Measurement: when can a machine-made number be trusted?
+
+Sensors calibrated with machine learning drift, are biased by the data they were calibrated on, and rarely report how uncertain they are. The same problems face soft sensors in process analytical technology (PAT) and real-time release testing.
+
+- **The Relocation Problem of Field Calibrated Low-Cost Sensor Systems in Air Quality Monitoring: A Sampling Bias.** *Sensors*, 2020. Traces the loss of accuracy after relocation to non-representative calibration data. [DOI](https://doi.org/10.3390/s20216198)
+- **Variational Bayesian Calibration of Low-Cost Gas Sensor Systems in Air Quality Monitoring.** *Measurement: Sensors*, 2022. Bayesian calibration that flags inputs outside the calibrated range through rising predictive uncertainty. [DOI](https://doi.org/10.1016/j.measen.2021.100365)
+- **Efficient and Automated Generation of Orthogonal Atmospheres for the Characterization of Low-Cost Gas Sensor Systems.** *IEEE Transactions on Instrumentation and Measurement*, 2022. An automated, SI-traceable test rig that uses fractional factorial designs to calibrate sensor arrays efficiently. [DOI](https://doi.org/10.1109/TIM.2022.3198747)
+- **Stochastic Online Calibration of Low-Cost Gas Sensor Networks with Mobile References.** *IEEE Access*, 2022. Continuous recalibration of sensor networks from encounters with mobile reference instruments. [DOI](https://doi.org/10.1109/access.2022.3145945)
+- **Sequential Recalibration of Wireless Sensor Networks with (Stochastic) Gradient Descent and Mobile References.** *Measurement: Sensors*, 2021. [DOI](https://doi.org/10.1016/j.measen.2021.100115)
+- **Traceable PM2.5 and PM10 Calibration of Low-Cost Sensors with Ambient-Like Aerosols Generated in the Laboratory.** *Applied Sciences*, 2021. [DOI](https://doi.org/10.3390/app11199014)
+- **Towards a Digital Twin for Air Quality Monitoring Networks in Smart Cities.** IEEE International Smart Cities Conference, 2022. [DOI](https://doi.org/10.1109/ISC255366.2022.9921782)
+- **Standardization Procedures for Real-Time Breath Analysis by Secondary Electrospray Ionization High-Resolution Mass Spectrometry.** *Analytical and Bioanalytical Chemistry*, 2019. [DOI](https://doi.org/10.1007/s00216-019-01764-8)
+- **Reliable Air Quality Monitoring with Low-Cost Gas Sensor Systems in Smart Cities.** PhD thesis, University of Portsmouth, 2023. [Link](https://researchportal.port.ac.uk/en/studentTheses/reliable-air-quality-monitoring-with-low-cost-gas-sensor-systems-)
+
+### 2. Monitoring: when does a system notice that it no longer works?
+
+Autonomous operation requires systems that detect drift and out-of-distribution inputs themselves. These papers ask when unsupervised anomaly detection can do that, and when it provably cannot.
+
+- **When Is Unsupervised Anomaly Detection Reliable Under Degradation? A Region-Based Theory of Detectability for Industrial Monitoring.** Preprint, 2026. An algorithm-independent theory of when anomaly detectors can tell degradation of a measurement chain apart from admissible changes in operating conditions, and when no method can. [ResearchGate](https://www.researchgate.net/publication/418833208_When_Is_Unsupervised_Anomaly_Detection_Reliable_Under_Degradation_A_Region-Based_Theory_of_Detectability_for_Industrial_Monitoring)
+- **Relevance of Drift Components and Unit-to-Unit Variability in the Predictive Maintenance of Low-Cost Electrochemical Sensor Systems.** *Sensors*, 2021. Predictive maintenance from calibration data alone, and the drift patterns under which it fails. [DOI](https://doi.org/10.3390/s21093298)
+
+### 3. Decision: when can a machine decide?
+
+Where a decision problem can be stated precisely, an explicit model whose output can be checked should decide. Where it cannot, the failure modes of the model define how far it can be trusted.
+
+- **KairOS: Constraint-Based Decision Automation with Independent Plan Checking for Aseptic Fill-Finish Scheduling.** Preprint, 2026. An open-source scheduler for aseptic fill-finish manufacturing: a constraint-programming model plans from thawing to packaging with validated hold times as hard constraints, an independent rule check tests every plan, and a planner approves and signs it. [ResearchGate](https://www.researchgate.net/publication/418728186_KairOS_Constraint-Based_Decision_Automation_with_Independent_Plan_Checking_for_Aseptic_Fill-Finish_Scheduling) · [GitHub](https://github.com/gtancev/KairOS)
+- **Crystallization Process Design by Proximal Policy Optimization.** Preprint, 2024. Deep reinforcement learning finds cooling strategies for batch crystallization that produce larger particles than linear cooling profiles. [DOI](https://doi.org/10.36227/techrxiv.170792884.44909118/v3)
+- **Governing Large Language Models in Regulated Pharmaceutical Environments: A Risk Engineering Framework.** Preprint, 2026. A failure taxonomy for LLMs, retrieval-augmented generation and agents in GxP workflows, separating failure modes that engineering can reduce from those it cannot. [ResearchGate](https://www.researchgate.net/publication/404873511_Governing_Large_Language_Models_in_Regulated_Pharmaceutical_Environments_A_Risk_Engineering_Framework)
+- **Identifying Key Predictors of Mortality in Young Patients on Chronic Haemodialysis: A Machine Learning Approach.** *Nephrology Dialysis Transplantation*, 2021. [DOI](https://doi.org/10.1093/ndt/gfaa128)
+
+### 4. Organization: how does value arise when decisions are delegated?
+
+AI is a general-purpose technology. As with electrification and computing, its value appears when operating models are redesigned around it, not when it is inserted into existing ones.
+
+- **Artificial Intelligence as a General Purpose Technology: The Case of the Pharmaceutical Industry.** Preprint, 2026. The synthesis of this research programme: why, as with electrification, the productivity gains of AI in pharma depend on redesigning the organization around it. [ResearchGate](https://www.researchgate.net/publication/405192948_Artificial_Intelligence_as_a_General_Purpose_Technology_The_Case_of_the_Pharmaceutical_Industry)
+- **Information-Proportional Attention: An Artificial Intelligence Strategy for the Pharmaceutical Value Chain.** Preprint, 2026. How AI changes the economics of information coordination across pharmacovigilance, manufacturing and quality control, supply chain planning, regulatory affairs, clinical operations and quality management, with 49 AI applications assessed for deployment readiness and a sequenced investment programme. [ResearchGate](https://www.researchgate.net/publication/410878751_Information-Proportional_Attention_An_Artificial_Intelligence_Strategy_for_the_Pharmaceutical_Value_Chain)
+- **From Adoption to Transformation: A Framework for AI-Driven Operating Model Redesign in the Pharmaceutical Industry.** Preprint, 2026. The Transformation Sequence (reduce, standardize, digitize, automate, augment, govern) and the move from validation to delegation. [ResearchGate](https://www.researchgate.net/publication/404051396_From_Adoption_to_Transformation_A_Framework_for_AI-Driven_Operating_Model_Redesign_in_the_Pharmaceutical_Industry)
+- **Cumulative Intelligence: Why Artificial Intelligence in Chemistry, Manufacturing, and Controls Must Be a Knowledge Architecture and Not a Tool.** Preprint, 2026. A blueprint for making CMC development cumulative: capture, structure, connect, predict. [ResearchGate](https://www.researchgate.net/publication/404371839_Cumulative_Intelligence_Why_Artificial_Intelligence_in_Chemistry_Manufacturing_and_Controls_Must_Be_a_Knowledge_Architecture_and_Not_a_Tool)
+- **Performance Measurement of AI-Enabled Knowledge Architectures in Regulated Industries.** Preprint, 2026. Seventeen indicators derived from the audit trail that regulated organizations already keep. [ResearchGate](https://www.researchgate.net/publication/404414233_Performance_Measurement_of_AI-Enabled_Knowledge_Architectures_in_Regulated_Industries)
+
+### 5. Evidence: does the claimed performance hold up?
+
+- **What "AI-Discovered" Means in the Clinic: An Audit of 107 AI-Derived Drug Candidates.** *AI Chemistry*, 2026 (accepted). A reconstruction and three-year follow-up of the first published cohort of AI-derived molecules, with proposed minimum reporting items for a clinical benchmark. [ResearchGate](https://www.researchgate.net/publication/417809139_What_AI-Discovered_Means_in_the_Clinic_An_Audit_of_107_AI-Derived_Drug_Candidates)
+
 ## Writing
 
-I write about AI in the pharmaceutical industry in my LinkedIn newsletter, [*Pharmaceuticals Rewired*](https://www.linkedin.com/newsletters/pharmaceuticals-rewired-7465475701672943616).
+I write about AI in the pharmaceutical industry in my LinkedIn newsletter, [*Pharmaceuticals Rewired*](https://www.linkedin.com/newsletters/pharmaceuticals-rewired-7465475701672943616): how it changes development, manufacturing and quality, and what the evidence shows.
 
-## Publications
-
-### 2026
-
-**G. Tancev**, "What 'AI-Discovered' Means in the Clinic: An Audit of 107 AI-Derived Drug Candidates," *AI Chemistry*, 2026 (accepted). [ResearchGate](https://www.researchgate.net/publication/417809139_What_AI-Discovered_Means_in_the_Clinic_An_Audit_of_107_AI-Derived_Drug_Candidates).
-
-**G. Tancev**, "Artificial Intelligence as a General Purpose Technology: The Case of the Pharmaceutical Industry," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/405192948_Artificial_Intelligence_as_a_General_Purpose_Technology_The_Case_of_the_Pharmaceutical_Industry).
-
-**G. Tancev**, "Information-Proportional Attention: An Artificial Intelligence Strategy for the Pharmaceutical Value Chain," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/410878751_Information-Proportional_Attention_An_Artificial_Intelligence_Strategy_for_the_Pharmaceutical_Value_Chain).
-
-**G. Tancev**, "KairOS: Constraint-Based Decision Automation with Independent Plan Checking for Aseptic Fill-Finish Scheduling," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/418728186_KairOS_Constraint-Based_Decision_Automation_with_Independent_Plan_Checking_for_Aseptic_Fill-Finish_Scheduling). Code: [GitHub](https://github.com/gtancev/KairOS).
-
-**G. Tancev**, "When Is Unsupervised Anomaly Detection Reliable Under Degradation? A Region-Based Theory of Detectability for Industrial Monitoring," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/418833208_When_Is_Unsupervised_Anomaly_Detection_Reliable_Under_Degradation_A_Region-Based_Theory_of_Detectability_for_Industrial_Monitoring).
-
-**G. Tancev**, "Governing Large Language Models in Regulated Pharmaceutical Environments: A Risk Engineering Framework," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/404873511_Governing_Large_Language_Models_in_Regulated_Pharmaceutical_Environments_A_Risk_Engineering_Framework).
-
-**G. Tancev**, "Performance Measurement of AI-Enabled Knowledge Architectures in Regulated Industries," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/404414233_Performance_Measurement_of_AI-Enabled_Knowledge_Architectures_in_Regulated_Industries).
-
-**G. Tancev**, "Cumulative Intelligence: Why Artificial Intelligence in Chemistry, Manufacturing, and Controls Must Be a Knowledge Architecture and Not a Tool," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/404371839_Cumulative_Intelligence_Why_Artificial_Intelligence_in_Chemistry_Manufacturing_and_Controls_Must_Be_a_Knowledge_Architecture_and_Not_a_Tool).
-
-**G. Tancev**, "From Adoption to Transformation: A Framework for AI-Driven Operating Model Redesign in the Pharmaceutical Industry," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/404051396_From_Adoption_to_Transformation_A_Framework_for_AI-Driven_Operating_Model_Redesign_in_the_Pharmaceutical_Industry).
-
-### 2024
-
-**G. Tancev**, "Crystallization Process Design by Proximal Policy Optimization," preprint, 2024. DOI: [10.36227/techrxiv.170792884](https://doi.org/10.36227/techrxiv.170792884.44909118/v3).
-
-### 2023
-
-**G. Tancev**, "Reliable Air Quality Monitoring with Low-Cost Gas Sensor Systems in Smart Cities," 2023. [Dissertation](https://researchportal.port.ac.uk/en/studentTheses/reliable-air-quality-monitoring-with-low-cost-gas-sensor-systems-).
-
-### 2022
-
-**G. Tancev** and F. G. Toro, "Towards a Digital Twin for Air Quality Monitoring Networks in Smart Cities," in ISC2 2022 - 8th IEEE International Smart Cities Conference, IEEE, 2022, pp. 1–4, ISBN: 9781665485616. DOI: [10.1109/ISC255366.2022.9921782](https://doi.org/10.1109/ISC255366.2022.9921782).
-
-**G. Tancev**, A. Ackermann, G. Schaller, and C. Pascale, "Efficient and Automated Generation of Orthogonal Atmospheres for the Characterization of Low-Cost Gas Sensor Systems in Air Quality Monitoring," IEEE Transactions on Instrumentation and Measurement, vol. 71, 2022. DOI: [10.1109/TIM.2022.3198747](https://doi.org/10.1109/TIM.2022.3198747).
-
-**G. Tancev** and F. Grasso Toro, "Stochastic Online Calibration of Low-Cost Gas Sensor Networks with Mobile References," IEEE Access, vol. 10, pp. 13901–13910, 2022. DOI: [10.1109/access.2022.3145945](https://doi.org/10.1109/access.2022.3145945).
-
-**G. Tancev** and F. Grasso Toro, "Variational Bayesian calibration of low-cost gas sensor systems in air quality monitoring," Measurement: Sensors, vol. 19, p. 100365, 2022. DOI: [10.1016/j.measen.2021.100365](https://doi.org/10.1016/j.measen.2021.100365).
-
-### 2021
-
-**G. Tancev** and F. Grasso Toro, "Sequential Recalibration of Wireless Sensor Networks with (Stochastic) Gradient Descent and Mobile References," vol. 18, 2021, p. 100115. DOI: [10.1016/j.measen.2021.100115](https://doi.org/10.1016/j.measen.2021.100115).
-
-V. Gotta, **G. Tancev**, O. Marsenic, J. E. Vogt, and M. Pfister, "Identifying key predictors of mortality in young patients on chronic haemodialysis - A machine learning approach," Nephrology Dialysis Transplantation, vol. 36, no. 3, pp. 519–528, 2021. DOI: [10.1093/ndt/gfaa128](https://doi.org/10.1093/ndt/gfaa128).
-
-S. Horender, **G. Tancev**, K. Auderset, and K. Vasilatou, "Traceable PM2.5 and PM10 Calibration of Low-Cost Sensors with Ambient-Like Aerosols Generated in the Laboratory," Applied Sciences, vol. 11, p. 9014, 2021. DOI: [10.3390/app11199014](https://doi.org/10.3390/app11199014).
-
-**G. Tancev**, "Relevance of Drift Components and Unit-to-Unit Variability in the Predictive Maintenance of Low-Cost Electrochemical Sensor Systems in Air Quality Monitoring," Sensors, vol. 21, no. 9, p. 3298, 2021. DOI: [10.3390/s21093298](https://doi.org/10.3390/s21093298).
-
-### 2020
-
-**G. Tancev** and C. Pascale, "The Relocation Problem of Field Calibrated Low-Cost Sensor Systems in Air Quality Monitoring: A Sampling Bias," Sensors, vol. 20, no. 21, 2020. DOI: [10.3390/s20216198](https://doi.org/10.3390/s20216198).
-
-K. D. Singh, **G. Tancev**, F. Decrue, et al., "Standardization procedures for real-time breath analysis by secondary electrospray ionization high-resolution mass spectrometry," Analytical and Bioanalytical Chemistry, vol. 411, no. 19, pp. 4883–4898, 2019. DOI: [10.1007/s00216-019-01764-8](https://doi.org/10.1007/s00216-019-01764-8).
+A complete list of publications is on [Google Scholar](https://scholar.google.com/citations?user=KhWcMGAAAAAJ) and [ORCID](https://orcid.org/0000-0003-0012-1796).

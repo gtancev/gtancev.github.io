@@ -26,7 +26,7 @@
 	{% seo title=false %}
 
 	<!-- Structured data: who this site is about -->
-	{% if page.url == "/" or page.url == "/about" or page.url == "/research" %}
+	{% if page.url == "/" or page.url == "/about" %}
 	{% include person-schema.html %}
 	{% endif %}
 
