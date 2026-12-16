@@ -20,19 +20,15 @@
 
 	<!-- Page Info -->
 	<link rel="shortcut icon" href="{{ site.data.settings.basic_settings.favicon_image | relative_url }}">
-	<title>{% if page.url == "/" %}{{ site.data.settings.basic_settings.site_title }} – {{ page.title }}{% else %}{{ page.title }} – {{ site.data.settings.basic_settings.site_title }}{% endif %}</title>
-	<meta name="description" content="{{ page.description | strip_html | xml_escape }}">
+	<title>{% if page.url == "/" %}{{ site.data.settings.basic_settings.site_title }} – {{ site.tagline }}{% else %}{{ page.title }} – {{ site.data.settings.basic_settings.site_title }}{% endif %}</title>
 
-	<!-- Twitter Card -->
-	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:title" content="{% if page.url == "/" %}{{ site.data.settings.basic_settings.site_title }} – {{ page.title }}{% else %}{{ page.title }} – {{ site.data.settings.basic_settings.site_title }}{% endif %}">
-	<meta name="twitter:description" content="{{ page.description | strip_html | xml_escape }}">
-	<meta name="twitter:image:src" content="{{ page.featured_image | absolute_url }}">
+	<!-- SEO: description, canonical URL, Open Graph, Twitter card -->
+	{% seo title=false %}
 
-	<!-- Facebook OpenGraph -->
-	<meta property="og:title" content="{% if page.url == "/" %}{{ site.data.settings.basic_settings.site_title }} – {{ page.title }}{% else %}{{ page.title }} – {{ site.data.settings.basic_settings.site_title }}{% endif %}" />
-	<meta property="og:description" content="{{ page.description | strip_html | xml_escape }}" />
-	<meta property="og:image" content="{{ page.featured_image | absolute_url }}" />
+	<!-- Structured data: who this site is about -->
+	{% if page.url == "/" or page.url == "/about" or page.url == "/research" %}
+	{% include person-schema.html %}
+	{% endif %}
 
 	{% if site.data.settings.font_settings.font_embed %}
 	<!-- Font Embed Code -->

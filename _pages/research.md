@@ -1,0 +1,57 @@
+---
+title: Research
+subtitle: When can measurements, models and decisions be delegated to machines?
+description: >-
+  Research by Georgi Tancev, PhD, on trustworthy AI and decision automation in
+  regulated, high-stakes operations: ML-calibrated measurement and drift,
+  anomaly detection, decision systems for pharmaceutical manufacturing,
+  AI-driven operating model redesign and evidence on AI in drug discovery.
+seo:
+  type: WebPage
+---
+
+My work asks one question at five levels: under what conditions can intelligent systems operate reliably, with appropriately calibrated human oversight, in regulated and high-stakes environments? It started with machine-learning calibrated sensors in metrology and now spans the pharmaceutical value chain, from drug discovery and chemistry, manufacturing and controls (CMC) to manufacturing, supply and quality.
+
+## 1. Measurement: when can a machine-made number be trusted?
+
+Sensors calibrated with machine learning drift, are biased by the data they were calibrated on, and rarely report how uncertain they are. The same problems face soft sensors in process analytical technology (PAT) and real-time release testing.
+
+- **The Relocation Problem of Field Calibrated Low-Cost Sensor Systems in Air Quality Monitoring: A Sampling Bias.** *Sensors*, 2020. Traces the loss of accuracy after relocation to non-representative calibration data. [DOI](https://doi.org/10.3390/s20216198)
+- **Variational Bayesian Calibration of Low-Cost Gas Sensor Systems in Air Quality Monitoring.** *Measurement: Sensors*, 2022. Bayesian calibration that flags inputs outside the calibrated range through rising predictive uncertainty. [DOI](https://doi.org/10.1016/j.measen.2021.100365)
+- **Efficient and Automated Generation of Orthogonal Atmospheres for the Characterization of Low-Cost Gas Sensor Systems.** *IEEE Transactions on Instrumentation and Measurement*, 2022. An automated, SI-traceable test rig that uses fractional factorial designs to calibrate sensor arrays efficiently. [DOI](https://doi.org/10.1109/TIM.2022.3198747)
+- **Stochastic Online Calibration of Low-Cost Gas Sensor Networks with Mobile References.** *IEEE Access*, 2022. Continuous recalibration of sensor networks from encounters with mobile reference instruments. [DOI](https://doi.org/10.1109/access.2022.3145945)
+- **Sequential Recalibration of Wireless Sensor Networks with (Stochastic) Gradient Descent and Mobile References.** *Measurement: Sensors*, 2021. [DOI](https://doi.org/10.1016/j.measen.2021.100115)
+- **Traceable PM2.5 and PM10 Calibration of Low-Cost Sensors with Ambient-Like Aerosols Generated in the Laboratory.** *Applied Sciences*, 2021. [DOI](https://doi.org/10.3390/app11199014)
+- **Towards a Digital Twin for Air Quality Monitoring Networks in Smart Cities.** IEEE International Smart Cities Conference, 2022. [DOI](https://doi.org/10.1109/ISC255366.2022.9921782)
+- **Standardization Procedures for Real-Time Breath Analysis by Secondary Electrospray Ionization High-Resolution Mass Spectrometry.** *Analytical and Bioanalytical Chemistry*, 2019. [DOI](https://doi.org/10.1007/s00216-019-01764-8)
+- **Reliable Air Quality Monitoring with Low-Cost Gas Sensor Systems in Smart Cities.** PhD thesis, University of Portsmouth, 2023. [Link](https://researchportal.port.ac.uk/en/studentTheses/reliable-air-quality-monitoring-with-low-cost-gas-sensor-systems-)
+
+## 2. Monitoring: when does a system notice that it no longer works?
+
+Autonomous operation requires systems that detect drift and out-of-distribution inputs themselves. These papers ask when unsupervised anomaly detection can do that, and when it provably cannot.
+
+- **When Is Unsupervised Anomaly Detection Reliable Under Degradation? A Region-Based Theory of Detectability for Industrial Monitoring.** Preprint, 2026. [ResearchGate](https://www.researchgate.net/profile/Georgi-Tancev)
+- **Relevance of Drift Components and Unit-to-Unit Variability in the Predictive Maintenance of Low-Cost Electrochemical Sensor Systems.** *Sensors*, 2021. Predictive maintenance from calibration data alone, and the drift patterns under which it fails. [DOI](https://doi.org/10.3390/s21093298)
+
+## 3. Decision: when can a machine decide?
+
+Where a decision problem can be stated precisely, an explicit model whose output can be checked should decide. Where it cannot, the failure modes of the model define how far it can be trusted.
+
+- **KairOS**, an open-source scheduler for aseptic fill-finish manufacturing. A constraint-programming model plans from thawing to packaging with validated hold times as hard constraints, an independent rule check tests every plan, and a planner approves and signs it. [GitHub](https://github.com/gtancev)
+- **Crystallization Process Design by Proximal Policy Optimization.** Preprint, 2024. Deep reinforcement learning finds cooling strategies for batch crystallization that produce larger particles than linear cooling profiles. [DOI](https://doi.org/10.36227/techrxiv.170792884.44909118/v3)
+- **Governing Large Language Models in Regulated Pharmaceutical Environments: A Risk Engineering Framework.** Preprint, 2026. A failure taxonomy for LLMs, retrieval-augmented generation and agents in GxP workflows, separating failure modes that engineering can reduce from those it cannot. [ResearchGate](https://www.researchgate.net/publication/404873511)
+- **Identifying Key Predictors of Mortality in Young Patients on Chronic Haemodialysis: A Machine Learning Approach.** *Nephrology Dialysis Transplantation*, 2021. [DOI](https://doi.org/10.1093/ndt/gfaa128)
+
+## 4. Organization: how does value arise when decisions are delegated?
+
+AI is a general-purpose technology. As with electrification and computing, its value appears when operating models are redesigned around it, not when it is inserted into existing ones.
+
+- **From Adoption to Transformation: A Framework for AI-Driven Operating Model Redesign in the Pharmaceutical Industry.** Preprint, 2026. The Transformation Sequence (reduce, standardize, digitize, automate, augment, govern) and the move from validation to delegation. [ResearchGate](https://www.researchgate.net/publication/404051396)
+- **Cumulative Intelligence: Why Artificial Intelligence in Chemistry, Manufacturing, and Controls Must Be a Knowledge Architecture and Not a Tool.** Preprint, 2026. A blueprint for making CMC development cumulative: capture, structure, connect, predict. [ResearchGate](https://www.researchgate.net/publication/404371839)
+- **Performance Measurement of AI-Enabled Knowledge Architectures in Regulated Industries.** Preprint, 2026. Seventeen indicators derived from the audit trail that regulated organizations already keep. [ResearchGate](https://www.researchgate.net/profile/Georgi-Tancev)
+
+## 5. Evidence: does the claimed performance hold up?
+
+- **What "AI-Discovered" Means in the Clinic: An Audit of 106 AI-Derived Drug Candidates.** Preprint, 2026. A reconstruction and three-year follow-up of the first published cohort of AI-derived molecules, with proposed minimum reporting items for a clinical benchmark. [ResearchGate](https://www.researchgate.net/profile/Georgi-Tancev)
+
+A complete list of publications is on [Google Scholar](https://scholar.google.com/citations?user=KhWcMGAAAAAJ) and [ORCID](https://orcid.org/0000-0003-0012-1796).

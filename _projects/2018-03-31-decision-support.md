@@ -2,7 +2,7 @@
 title: 'Chemical Process Design'
 subtitle: 'Minimizing drug development time through decision support systems.'
 date: 2018-03-31 00:00:00
-description: Chemical Process Design
+description: 'Decision support for chemical process design in drug development: mathematical models and simulations that replace costly experiments when choosing manufacturing routes, such as crystallization.'
 featured_image: '/images/projects/decision-support/2.jpg'
 ---
 

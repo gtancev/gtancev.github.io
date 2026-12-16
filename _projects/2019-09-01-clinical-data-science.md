@@ -2,7 +2,7 @@
 title: 'Clinical Data Science'
 subtitle: 'Searching for risk factors of mortality.'
 date: 2019-09-01 00:00:00
-description: Clinical Data Science
+description: 'Machine learning on clinical data of children on chronic haemodialysis to identify key predictors of mortality, published in Nephrology Dialysis Transplantation.'
 featured_image: '/images/projects/clinical-data-analysis/1.jpg'
 ---
 
