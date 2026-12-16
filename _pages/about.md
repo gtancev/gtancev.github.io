@@ -2,9 +2,8 @@
 title: Hello, I'm Georgi.
 subtitle: Nice to meet you!
 description: >-
-  Georgi Tancev, PhD, is a chemical engineer and machine learning researcher
-  working on trustworthy AI and decision automation in pharmaceutical
-  development, clinical research and manufacturing.
+  Georgi Tancev, PhD, is a chemical engineer and machine learning researcher designing
+  decision-ready operating models for AI-enabled life sciences organizations.
 featured_image: /images/me/1.jpg
 seo:
   type: ProfilePage
