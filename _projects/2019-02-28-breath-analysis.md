@@ -2,7 +2,7 @@
 title: 'Breath Metabolomics'
 subtitle: 'Diagnosing dieases from exhaled breath.'
 date: 2019-02-28 00:00:00
-description: Breath Metabolomics
+description: 'Standardizing real-time breath analysis by secondary electrospray ionization high-resolution mass spectrometry (SESI-HRMS) so that breath signatures become reproducible and clinically interpretable.'
 featured_image: '/images/projects/breath-analysis/1.jpg'
 ---
 

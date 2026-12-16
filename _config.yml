@@ -1,6 +1,27 @@
 site: Georgi Tancev, PhD
+title: Georgi Tancev, PhD
+tagline: Trustworthy AI and Decision Automation in Pharma
+description: >-
+  Georgi Tancev, PhD, works on when AI and automated decisions can be trusted
+  in regulated, high-stakes operations: from ML-calibrated measurements and
+  drift detection to decision systems for pharmaceutical manufacturing,
+  AI-driven operating model redesign and evidence on AI in drug discovery.
+lang: en_US
 
-url: https://gtancev.github.io/
+author:
+  name: Georgi Tancev
+  url: https://gtancev.github.io
+
+social:
+  name: Georgi Tancev
+  links:
+    - https://www.linkedin.com/in/gtancev/
+    - https://scholar.google.com/citations?user=KhWcMGAAAAAJ
+    - https://www.researchgate.net/profile/Georgi-Tancev
+    - https://orcid.org/0000-0003-0012-1796
+    - https://github.com/gtancev
+
+url: https://gtancev.github.io
 baseurl:
 
 collections:
@@ -20,6 +41,7 @@ defaults:
       path: ""
     values:
       layout: "default"
+      image: /images/social.jpg
   -
     scope:
       path: ""
@@ -51,6 +73,7 @@ sass:
 plugins:
   - jekyll-paginate
   - jekyll-sitemap
+  - jekyll-seo-tag
 
 paginate: 6
 paginate_path: "/blog/page:num/"

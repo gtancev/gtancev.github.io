@@ -2,7 +2,7 @@
 title: 'Low-Cost Gas Sensor Networks'
 subtitle: 'Defining protocols for reliable measurements.'
 date: 2022-12-31 00:00:00
-description: Low-Cost Gas Sensor Networks
+description: 'Machine-learning calibration, drift detection and online recalibration of low-cost gas sensor networks, with protocols for trustworthy, SI-traceable measurements.'
 featured_image: '/images/projects/sensor-systems/1_alt.jpg'
 ---
 

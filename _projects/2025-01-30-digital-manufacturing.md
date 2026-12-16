@@ -2,7 +2,7 @@
 title: 'Data-Driven Manufacturing Operations'
 subtitle: 'Fostering a culture of data-driven decision-making in pharmaceutical manufacturing.'
 date: 2025-01-01 00:00:00
-description: 'Data-Driven Manufacturing Operations'
+description: 'Data-driven decision-making in pharmaceutical manufacturing: analytics, root-cause analysis, hold-time and cleaning tracking, and batch release management on the shop floor.'
 featured_image: '/images/projects/digital-manufacturing/1.jpg'
 ---
 
