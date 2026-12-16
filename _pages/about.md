@@ -31,8 +31,6 @@ I write about AI in the pharmaceutical industry on [LinkedIn](https://www.linked
 
 **G. Tancev**, "What 'AI-Discovered' Means in the Clinic: An Audit of 107 AI-Derived Drug Candidates," *AI Chemistry*, 2026 (accepted). [ResearchGate](https://www.researchgate.net/publication/417809139_What_AI-Discovered_Means_in_the_Clinic_An_Audit_of_107_AI-Derived_Drug_Candidates).
 
-### 2026 (preprints)
-
 **G. Tancev**, "Artificial Intelligence as a General Purpose Technology: The Case of the Pharmaceutical Industry," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/405192948_Artificial_Intelligence_as_a_General_Purpose_Technology_The_Case_of_the_Pharmaceutical_Industry).
 
 **G. Tancev**, "Information-Proportional Attention: An Artificial Intelligence Strategy for the Pharmaceutical Value Chain," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/410878751_Information-Proportional_Attention_An_Artificial_Intelligence_Strategy_for_the_Pharmaceutical_Value_Chain).
