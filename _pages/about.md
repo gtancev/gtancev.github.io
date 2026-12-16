@@ -26,6 +26,8 @@ Outside of work, I pursue travel, photography, writing, and sports—activities 
 
 ### 2026 (preprints)
 
+**G. Tancev**, "Artificial Intelligence as a General Purpose Technology: The Case of the Pharmaceutical Industry," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/405192948_Artificial_Intelligence_as_a_General_Purpose_Technology_The_Case_of_the_Pharmaceutical_Industry).
+
 **G. Tancev**, "Information-Proportional Attention: An Artificial Intelligence Strategy for the Pharmaceutical Value Chain," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/410878751_Information-Proportional_Attention_An_Artificial_Intelligence_Strategy_for_the_Pharmaceutical_Value_Chain).
 
 **G. Tancev**, "KairOS: Constraint-Based Decision Automation with Independent Plan Checking for Aseptic Fill-Finish Scheduling," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/418728186_KairOS_Constraint-Based_Decision_Automation_with_Independent_Plan_Checking_for_Aseptic_Fill-Finish_Scheduling). Code: [GitHub](https://github.com/gtancev/KairOS).
