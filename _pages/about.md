@@ -38,7 +38,7 @@ Outside of work, I pursue travel, photography, writing, and sports—activities 
 
 **G. Tancev**, "Governing Large Language Models in Regulated Pharmaceutical Environments: A Risk Engineering Framework," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/404873511_Governing_Large_Language_Models_in_Regulated_Pharmaceutical_Environments_A_Risk_Engineering_Framework).
 
-**G. Tancev**, "Performance Measurement of AI-Enabled Knowledge Architectures in Regulated Industries," preprint, 2026.
+**G. Tancev**, "Performance Measurement of AI-Enabled Knowledge Architectures in Regulated Industries," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/404414233_Performance_Measurement_of_AI-Enabled_Knowledge_Architectures_in_Regulated_Industries).
 
 **G. Tancev**, "Cumulative Intelligence: Why Artificial Intelligence in Chemistry, Manufacturing, and Controls Must Be a Knowledge Architecture and Not a Tool," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/404371839).
 
