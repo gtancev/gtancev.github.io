@@ -42,7 +42,7 @@ Outside of work, I pursue travel, photography, writing, and sports—activities 
 
 **G. Tancev**, "Cumulative Intelligence: Why Artificial Intelligence in Chemistry, Manufacturing, and Controls Must Be a Knowledge Architecture and Not a Tool," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/404371839_Cumulative_Intelligence_Why_Artificial_Intelligence_in_Chemistry_Manufacturing_and_Controls_Must_Be_a_Knowledge_Architecture_and_Not_a_Tool).
 
-**G. Tancev**, "From Adoption to Transformation: A Framework for AI-Driven Operating Model Redesign in the Pharmaceutical Industry," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/404051396).
+**G. Tancev**, "From Adoption to Transformation: A Framework for AI-Driven Operating Model Redesign in the Pharmaceutical Industry," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/404051396_From_Adoption_to_Transformation_A_Framework_for_AI-Driven_Operating_Model_Redesign_in_the_Pharmaceutical_Industry).
 
 ### 2024
 
