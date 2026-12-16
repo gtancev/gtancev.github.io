@@ -30,7 +30,7 @@ Sensors calibrated with machine learning drift, are biased by the data they were
 
 Autonomous operation requires systems that detect drift and out-of-distribution inputs themselves. These papers ask when unsupervised anomaly detection can do that, and when it provably cannot.
 
-- **When Is Unsupervised Anomaly Detection Reliable Under Degradation? A Region-Based Theory of Detectability for Industrial Monitoring.** Preprint, 2026. [ResearchGate](https://www.researchgate.net/profile/Georgi-Tancev)
+- **When Is Unsupervised Anomaly Detection Reliable Under Degradation? A Region-Based Theory of Detectability for Industrial Monitoring.** Preprint, 2026. An algorithm-independent theory of when anomaly detectors can tell degradation of a measurement chain apart from admissible changes in operating conditions, and when no method can. [ResearchGate](https://www.researchgate.net/publication/418833208_When_Is_Unsupervised_Anomaly_Detection_Reliable_Under_Degradation_A_Region-Based_Theory_of_Detectability_for_Industrial_Monitoring)
 - **Relevance of Drift Components and Unit-to-Unit Variability in the Predictive Maintenance of Low-Cost Electrochemical Sensor Systems.** *Sensors*, 2021. Predictive maintenance from calibration data alone, and the drift patterns under which it fails. [DOI](https://doi.org/10.3390/s21093298)
 
 ## 3. Decision: when can a machine decide?

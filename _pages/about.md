@@ -32,7 +32,7 @@ Outside of work, I pursue travel, photography, writing, and sports—activities 
 
 **G. Tancev**, "KairOS: Constraint-Based Decision Automation with Independent Plan Checking for Aseptic Fill-Finish Scheduling," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/418728186_KairOS_Constraint-Based_Decision_Automation_with_Independent_Plan_Checking_for_Aseptic_Fill-Finish_Scheduling). Code: [GitHub](https://github.com/gtancev/KairOS).
 
-**G. Tancev**, "When Is Unsupervised Anomaly Detection Reliable Under Degradation? A Region-Based Theory of Detectability for Industrial Monitoring," preprint, 2026.
+**G. Tancev**, "When Is Unsupervised Anomaly Detection Reliable Under Degradation? A Region-Based Theory of Detectability for Industrial Monitoring," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/418833208_When_Is_Unsupervised_Anomaly_Detection_Reliable_Under_Degradation_A_Region-Based_Theory_of_Detectability_for_Industrial_Monitoring).
 
 **G. Tancev**, "What 'AI-Discovered' Means in the Clinic: An Audit of 107 AI-Derived Drug Candidates," preprint, 2026. [ResearchGate](https://www.researchgate.net/publication/417809139_What_AI-Discovered_Means_in_the_Clinic_An_Audit_of_107_AI-Derived_Drug_Candidates).
 
