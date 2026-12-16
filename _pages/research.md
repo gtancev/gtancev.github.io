@@ -58,6 +58,6 @@ AI is a general-purpose technology. As with electrification and computing, its v
 
 ## Writing
 
-I write regularly about AI in the pharmaceutical industry on LinkedIn: how it changes development, manufacturing and quality, and what the evidence shows. [Read the articles on LinkedIn](https://www.linkedin.com/in/gtancev/recent-activity/articles/).
+I write regularly about AI in the pharmaceutical industry on LinkedIn: how it changes development, manufacturing and quality, and what the evidence shows. [Subscribe to *Pharmaceuticals Rewired* on LinkedIn](https://www.linkedin.com/newsletters/pharmaceuticals-rewired-7465475701672943616).
 
 A complete list of publications is on [Google Scholar](https://scholar.google.com/citations?user=KhWcMGAAAAAJ) and [ORCID](https://orcid.org/0000-0003-0012-1796).

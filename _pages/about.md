@@ -23,7 +23,7 @@ Outside of work, I pursue travel, photography, writing, and sports—activities 
 
 ## Writing
 
-I write about AI in the pharmaceutical industry on [LinkedIn](https://www.linkedin.com/in/gtancev/recent-activity/articles/).
+I write about AI in the pharmaceutical industry in my LinkedIn newsletter, [*Pharmaceuticals Rewired*](https://www.linkedin.com/newsletters/pharmaceuticals-rewired-7465475701672943616).
 
 ## Publications
 
