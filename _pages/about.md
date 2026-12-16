@@ -22,6 +22,10 @@ Colleagues describe me as curious, creative, and intellectually rigorous. I thri
 
 Outside of work, I pursue travel, photography, writing, and sports—activities that mirror my inclination to explore, observe, and understand the world from multiple angles.
 
+## Writing
+
+I write about AI in the pharmaceutical industry on [LinkedIn](https://www.linkedin.com/in/gtancev/recent-activity/articles/).
+
 ## Publications
 
 ### 2026 (preprints)

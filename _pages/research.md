@@ -56,4 +56,8 @@ AI is a general-purpose technology. As with electrification and computing, its v
 
 - **What "AI-Discovered" Means in the Clinic: An Audit of 107 AI-Derived Drug Candidates.** Preprint, 2026. A reconstruction and three-year follow-up of the first published cohort of AI-derived molecules, with proposed minimum reporting items for a clinical benchmark. [ResearchGate](https://www.researchgate.net/publication/417809139_What_AI-Discovered_Means_in_the_Clinic_An_Audit_of_107_AI-Derived_Drug_Candidates)
 
+## Writing
+
+I write regularly about AI in the pharmaceutical industry on LinkedIn: how it changes development, manufacturing and quality, and what the evidence shows. [Read the articles on LinkedIn](https://www.linkedin.com/in/gtancev/recent-activity/articles/).
+
 A complete list of publications is on [Google Scholar](https://scholar.google.com/citations?user=KhWcMGAAAAAJ) and [ORCID](https://orcid.org/0000-0003-0012-1796).
