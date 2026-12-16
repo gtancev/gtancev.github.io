@@ -40,11 +40,15 @@
 		font-size: 20px;
 	}
 
-	svg {
+	svg, i.ai {
 		position: absolute;
 		top: 50%;
 		left: 50%;
 		@include translate(-50%,-52%);
+	}
+
+	i.ai {
+		@include translate(-50%,-50%);
 	}
 
 	&:hover {

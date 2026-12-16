@@ -41,6 +41,8 @@ social_settings:
   google-plus_url: ''
   vimeo_url: ''
   pinterest_url: ''
+  google-scholar_url: 'https://scholar.google.com/citations?user=KhWcMGAAAAAJ'
+  orcid_url: 'https://orcid.org/0000-0003-0012-1796'
   github_url: 'https://github.com/gtancev'
   medium_url: 'https://medium.com/@gtancev'
   quora_url: ''
