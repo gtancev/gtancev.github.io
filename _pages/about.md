@@ -36,7 +36,6 @@ Sensors calibrated with machine learning drift, are biased by the data they were
 - **[Efficient and Automated Generation of Orthogonal Atmospheres for the Characterization of Low-Cost Gas Sensor Systems](https://doi.org/10.1109/TIM.2022.3198747).** *IEEE Transactions on Instrumentation and Measurement*, 2022. An automated, SI-traceable test rig that uses fractional factorial designs to calibrate sensor arrays efficiently.
 - **[Stochastic Online Calibration of Low-Cost Gas Sensor Networks with Mobile References](https://doi.org/10.1109/access.2022.3145945).** *IEEE Access*, 2022. Continuous recalibration of sensor networks from encounters with mobile reference instruments.
 - **[Sequential Recalibration of Wireless Sensor Networks with (Stochastic) Gradient Descent and Mobile References](https://doi.org/10.1016/j.measen.2021.100115).** *Measurement: Sensors*, 2021.
-- **[Traceable PM2.5 and PM10 Calibration of Low-Cost Sensors with Ambient-Like Aerosols Generated in the Laboratory](https://doi.org/10.3390/app11199014).** *Applied Sciences*, 2021.
 - **[Towards a Digital Twin for Air Quality Monitoring Networks in Smart Cities](https://doi.org/10.1109/ISC255366.2022.9921782).** IEEE International Smart Cities Conference, 2022.
 - **[Standardization Procedures for Real-Time Breath Analysis by Secondary Electrospray Ionization High-Resolution Mass Spectrometry](https://doi.org/10.1007/s00216-019-01764-8).** *Analytical and Bioanalytical Chemistry*, 2019.
 - **[Reliable Air Quality Monitoring with Low-Cost Gas Sensor Systems in Smart Cities](https://researchportal.port.ac.uk/en/studentTheses/reliable-air-quality-monitoring-with-low-cost-gas-sensor-systems-).** PhD thesis, University of Portsmouth, 2023.
@@ -70,7 +69,10 @@ AI is a general-purpose technology. As with electrification and computing, its v
 
 ### 5. Evidence: does the claimed performance hold up?
 
+A performance claim is only as good as the reference it is checked against: a traceable laboratory standard for a sensor, an industry benchmark for a drug candidate.
+
 - **[What "AI-Discovered" Means in the Clinic: An Audit of 107 AI-Derived Drug Candidates](https://www.researchgate.net/publication/417809139_What_AI-Discovered_Means_in_the_Clinic_An_Audit_of_107_AI-Derived_Drug_Candidates).** *AI Chemistry*, 2026 (accepted). A reconstruction and three-year follow-up of the first published cohort of AI-derived molecules, with proposed minimum reporting items for a clinical benchmark.
+- **[Traceable PM2.5 and PM10 Calibration of Low-Cost Sensors with Ambient-Like Aerosols Generated in the Laboratory](https://doi.org/10.3390/app11199014).** *Applied Sciences*, 2021. Tests low-cost particulate-matter sensors against traceable references, using ambient-like aerosols generated in the laboratory.
 
 ## Writing
 
