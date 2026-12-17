@@ -55,7 +55,7 @@ Where a decision problem can be stated precisely, an explicit model whose output
 - **[Identifying Key Predictors of Mortality in Young Patients on Chronic Haemodialysis: A Machine Learning Approach](https://doi.org/10.1093/ndt/gfaa128).** *Nephrology Dialysis Transplantation*, 2021.
 - **[Stochastic Online Calibration of Low-Cost Gas Sensor Networks with Mobile References](https://doi.org/10.1109/access.2022.3145945).** *IEEE Access*, 2022. Continuous recalibration of sensor networks from encounters with mobile reference instruments.
 - **[Sequential Recalibration of Wireless Sensor Networks with (Stochastic) Gradient Descent and Mobile References](https://doi.org/10.1016/j.measen.2021.100115).** *Measurement: Sensors*, 2021. Recalibration as an automated, repeated decision, made by gradient descent whenever a sensor meets a reference.
-- **[Towards a Digital Twin for Air Quality Monitoring Networks in Smart Cities](https://doi.org/10.1109/ISC255366.2022.9921782).** IEEE International Smart Cities Conference, 2022.
+- **[Towards a Digital Twin for Air Quality Monitoring Networks in Smart Cities](https://doi.org/10.1109/ISC255366.2022.9921782).** IEEE International Smart Cities Conference, 2022. A theoretical proposal to merge low-cost sensor networks and atmospheric pollution models into a single measurement instrument, in which sensors and model inform each other to keep the network traceable.
 
 ### 4. Organization: how does value arise when decisions are delegated?
 
