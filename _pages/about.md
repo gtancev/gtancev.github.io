@@ -34,8 +34,6 @@ Sensors calibrated with machine learning drift, are biased by the data they were
 
 - **[The Relocation Problem of Field Calibrated Low-Cost Sensor Systems in Air Quality Monitoring: A Sampling Bias](https://doi.org/10.3390/s20216198).** *Sensors*, 2020. Traces the loss of accuracy after relocation to non-representative calibration data.
 - **[Efficient and Automated Generation of Orthogonal Atmospheres for the Characterization of Low-Cost Gas Sensor Systems](https://doi.org/10.1109/TIM.2022.3198747).** *IEEE Transactions on Instrumentation and Measurement*, 2022. An automated, SI-traceable test rig that uses fractional factorial designs to calibrate sensor arrays efficiently.
-- **[Stochastic Online Calibration of Low-Cost Gas Sensor Networks with Mobile References](https://doi.org/10.1109/access.2022.3145945).** *IEEE Access*, 2022. Continuous recalibration of sensor networks from encounters with mobile reference instruments.
-- **[Sequential Recalibration of Wireless Sensor Networks with (Stochastic) Gradient Descent and Mobile References](https://doi.org/10.1016/j.measen.2021.100115).** *Measurement: Sensors*, 2021.
 - **[Towards a Digital Twin for Air Quality Monitoring Networks in Smart Cities](https://doi.org/10.1109/ISC255366.2022.9921782).** IEEE International Smart Cities Conference, 2022.
 - **[Standardization Procedures for Real-Time Breath Analysis by Secondary Electrospray Ionization High-Resolution Mass Spectrometry](https://doi.org/10.1007/s00216-019-01764-8).** *Analytical and Bioanalytical Chemistry*, 2019.
 - **[Reliable Air Quality Monitoring with Low-Cost Gas Sensor Systems in Smart Cities](https://researchportal.port.ac.uk/en/studentTheses/reliable-air-quality-monitoring-with-low-cost-gas-sensor-systems-).** PhD thesis, University of Portsmouth, 2023.
@@ -56,6 +54,8 @@ Where a decision problem can be stated precisely, an explicit model whose output
 - **[Crystallization Process Design by Proximal Policy Optimization](https://doi.org/10.36227/techrxiv.170792884.44909118/v3).** Preprint, 2024. Deep reinforcement learning finds cooling strategies for batch crystallization that produce larger particles than linear cooling profiles. Code on [GitHub](https://github.com/gtancev/chemRL).
 - **[Governing Large Language Models in Regulated Pharmaceutical Environments: A Risk Engineering Framework](https://www.researchgate.net/publication/404873511_Governing_Large_Language_Models_in_Regulated_Pharmaceutical_Environments_A_Risk_Engineering_Framework).** Preprint, 2026. A failure taxonomy for LLMs, retrieval-augmented generation and agents in GxP workflows, separating failure modes that engineering can reduce from those it cannot.
 - **[Identifying Key Predictors of Mortality in Young Patients on Chronic Haemodialysis: A Machine Learning Approach](https://doi.org/10.1093/ndt/gfaa128).** *Nephrology Dialysis Transplantation*, 2021.
+- **[Stochastic Online Calibration of Low-Cost Gas Sensor Networks with Mobile References](https://doi.org/10.1109/access.2022.3145945).** *IEEE Access*, 2022. Continuous recalibration of sensor networks from encounters with mobile reference instruments.
+- **[Sequential Recalibration of Wireless Sensor Networks with (Stochastic) Gradient Descent and Mobile References](https://doi.org/10.1016/j.measen.2021.100115).** *Measurement: Sensors*, 2021. Recalibration as an automated, repeated decision, made by gradient descent whenever a sensor meets a reference.
 
 ### 4. Organization: how does value arise when decisions are delegated?
 
