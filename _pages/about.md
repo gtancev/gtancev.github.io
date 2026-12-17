@@ -33,7 +33,6 @@ My work asks one question at five levels: under what conditions can intelligent 
 Sensors calibrated with machine learning drift, are biased by the data they were calibrated on, and rarely report how uncertain they are. The same problems face soft sensors in process analytical technology (PAT) and real-time release testing.
 
 - **[The Relocation Problem of Field Calibrated Low-Cost Sensor Systems in Air Quality Monitoring: A Sampling Bias](https://doi.org/10.3390/s20216198).** *Sensors*, 2020. Traces the loss of accuracy after relocation to non-representative calibration data.
-- **[Variational Bayesian Calibration of Low-Cost Gas Sensor Systems in Air Quality Monitoring](https://doi.org/10.1016/j.measen.2021.100365).** *Measurement: Sensors*, 2022. Bayesian calibration that flags inputs outside the calibrated range through rising predictive uncertainty.
 - **[Efficient and Automated Generation of Orthogonal Atmospheres for the Characterization of Low-Cost Gas Sensor Systems](https://doi.org/10.1109/TIM.2022.3198747).** *IEEE Transactions on Instrumentation and Measurement*, 2022. An automated, SI-traceable test rig that uses fractional factorial designs to calibrate sensor arrays efficiently.
 - **[Stochastic Online Calibration of Low-Cost Gas Sensor Networks with Mobile References](https://doi.org/10.1109/access.2022.3145945).** *IEEE Access*, 2022. Continuous recalibration of sensor networks from encounters with mobile reference instruments.
 - **[Sequential Recalibration of Wireless Sensor Networks with (Stochastic) Gradient Descent and Mobile References](https://doi.org/10.1016/j.measen.2021.100115).** *Measurement: Sensors*, 2021.
@@ -44,10 +43,11 @@ Sensors calibrated with machine learning drift, are biased by the data they were
 
 ### 2. Monitoring: when does a system notice that it no longer works?
 
-Autonomous operation requires systems that detect drift and out-of-distribution inputs themselves. These papers ask when unsupervised anomaly detection can do that, and when it provably cannot.
+Autonomous operation requires systems that detect drift and out-of-distribution inputs themselves. These papers ask how a model can flag inputs it was never calibrated for, and when unsupervised anomaly detection can detect degradation, and when it provably cannot.
 
 - **[When Is Unsupervised Anomaly Detection Reliable Under Degradation? A Region-Based Theory of Detectability for Industrial Monitoring](https://www.researchgate.net/publication/418833208_When_Is_Unsupervised_Anomaly_Detection_Reliable_Under_Degradation_A_Region-Based_Theory_of_Detectability_for_Industrial_Monitoring).** Preprint, 2026. An algorithm-independent theory of when anomaly detectors can tell degradation of a measurement chain apart from admissible changes in operating conditions, and when no method can.
 - **[Relevance of Drift Components and Unit-to-Unit Variability in the Predictive Maintenance of Low-Cost Electrochemical Sensor Systems](https://doi.org/10.3390/s21093298).** *Sensors*, 2021. Predictive maintenance from calibration data alone, and the drift patterns under which it fails.
+- **[Variational Bayesian Calibration of Low-Cost Gas Sensor Systems in Air Quality Monitoring](https://doi.org/10.1016/j.measen.2021.100365).** *Measurement: Sensors*, 2022. Bayesian calibration that flags inputs outside the calibrated range through rising predictive uncertainty.
 
 ### 3. Decision: when can a machine decide?
 
