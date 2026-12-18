@@ -71,7 +71,7 @@ AI is a general-purpose technology. As with electrification and computing, its v
 
 A performance claim is only as good as the reference it is checked against: a traceable laboratory standard for a sensor, an industry benchmark for a drug candidate.
 
-- **[What "AI-Discovered" Means in the Clinic: An Audit of 107 AI-Derived Drug Candidates](https://www.mdpi.com/3042-6723/1/4/23).** *AI Chemistry*, 2026. A reconstruction and three-year follow-up of the first published cohort of AI-derived molecules, with proposed minimum reporting items for a clinical benchmark.
+- **[What "AI-Discovered" Means in the Clinic: An Audit of 107 AI-Derived Drug Candidates](https://doi.org/10.3390/aichem1040023).** *AI Chemistry*, 2026. A reconstruction and three-year follow-up of the first published cohort of AI-derived molecules, with proposed minimum reporting items for a clinical benchmark.
 - **[Traceable PM2.5 and PM10 Calibration of Low-Cost Sensors with Ambient-Like Aerosols Generated in the Laboratory](https://doi.org/10.3390/app11199014).** *Applied Sciences*, 2021. Tests low-cost particulate-matter sensors against traceable references, using ambient-like aerosols generated in the laboratory.
 
 ## Writing
