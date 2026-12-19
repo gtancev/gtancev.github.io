@@ -1,6 +1,6 @@
 ---
 title: Hello, I'm Georgi.
-subtitle: Nice to meet you!
+subtitle: Designing decision-ready operating models for AI-enabled life sciences organizations
 description: >-
   Georgi Tancev, PhD, is a chemical engineer and machine learning researcher designing
   decision-ready operating models for AI-enabled life sciences organizations.
