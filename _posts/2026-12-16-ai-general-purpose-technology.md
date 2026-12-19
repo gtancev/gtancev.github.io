@@ -15,7 +15,7 @@ This pattern has a precedent. In 1990, the economist Paul David asked why electr
 
 <center>
 <figure>
-<img src="/images/posts/ai-gpt/fig1.png" width="800">
+<img src="/images/posts/ai-gpt/fig1.png" style="width:100%;max-width:1400px">
 <figcaption><b>Fig. 1:</b> With steam, one central shaft drove every machine, and the factory was laid out around it. With electricity, each machine could have its own motor, and the factory could be laid out around the work.</figcaption>
 </figure>
 </center>
@@ -32,7 +32,7 @@ For the pharmaceutical industry, the equivalent of the central shaft is centrali
 
 <center>
 <figure>
-<img src="/images/posts/ai-gpt/fig2.png" width="800">
+<img src="/images/posts/ai-gpt/fig2.png" style="width:100%;max-width:1400px">
 <figcaption><b>Fig. 2:</b> Today, information passes through several layers of people before a decision or report emerges. In a redesigned operating model, AI handles the information work in each process, and specialists act where their judgment is needed.</figcaption>
 </figure>
 </center>
@@ -55,7 +55,7 @@ Each question depends on the one before. A knowledge architecture cannot be buil
 
 <center>
 <figure>
-<img src="/images/posts/ai-gpt/fig3.png" width="800">
+<img src="/images/posts/ai-gpt/fig3.png" style="width:100%;max-width:1400px">
 <figcaption><b>Fig. 3:</b> The four questions of the research programme, each the subject of one paper, and the order in which they have to be answered.</figcaption>
 </figure>
 </center>
