@@ -14,7 +14,7 @@ redirect_from:
 
 ## Who am I?
 
-I work on one problem: how organizations in regulated, high-stakes environments can reliably delegate decisions to intelligent systems. My work combines hands-on development of **AI and automation** with the design of the **operating models** around them, across **pharmaceutical development**, **clinical research** and **pharmaceutical manufacturing**.
+I work on one problem: how organizations in **health and the life sciences** can reliably delegate decisions to intelligent systems, from how medicines are developed and made, to how patients are treated, to how the air people breathe is measured. My work combines hands-on development of **AI and automation** with the design of the **operating models** around them, across **pharmaceutical development**, **clinical research**, **pharmaceutical manufacturing** and **environmental monitoring**.
 
 I approach a problem by looking past the individual technology to the decision it is meant to support: what has to be measured, what can go wrong, who remains accountable, and what the organization must be able to do for the decision to hold. This often means connecting disciplines that usually work apart, such as measurement science, machine learning, process engineering and quality.
 
@@ -24,11 +24,11 @@ Outside of work, I pursue travel, photography, writing, and sports—activities 
 
 ## Research
 
-My research takes this question apart at five levels, each asking what it takes for a decision to be delegated with appropriately calibrated human oversight. It started with machine-learning calibrated sensors in measurement science and now spans the pharmaceutical value chain, from drug discovery through chemistry, manufacturing and controls to production, supply and quality. Together, the five levels are the building blocks of a decision-ready operating model: trustworthy data, monitoring that notices failure, decisions that can be checked, an organization redesigned around them, and evidence that they work.
+My research takes this question apart at five levels, each asking what it takes for a decision to be delegated with appropriately calibrated human oversight. It started with machine-learning calibrated sensors for air-quality monitoring, the measurements on which any assessment of air pollution and health depends, and now spans clinical research and the pharmaceutical value chain, from drug discovery through chemistry, manufacturing and controls to production, supply and quality. Together, the five levels are the building blocks of a decision-ready operating model: trustworthy data, monitoring that notices failure, decisions that can be checked, an organization redesigned around them, and evidence that they work.
 
 ### 1. Measurement: when can a machine-made number be trusted?
 
-Sensors calibrated with machine learning drift, are biased by the data they were calibrated on, and rarely report how uncertain they are. The same problems face soft sensors in process analytical technology (PAT) and real-time release testing.
+Whether a clean-air measure improves health can only be assessed once the air is measured reliably. Sensors calibrated with machine learning drift, are biased by the data they were calibrated on, and rarely report how uncertain they are. The same problems face soft sensors in process analytical technology (PAT) and real-time release testing.
 
 - **[Reliable Air Quality Monitoring with Low-Cost Gas Sensor Systems in Smart Cities](https://researchportal.port.ac.uk/en/studentTheses/reliable-air-quality-monitoring-with-low-cost-gas-sensor-systems-).** PhD thesis, University of Portsmouth, 2023.
 - **[Efficient and Automated Generation of Orthogonal Atmospheres for the Characterization of Low-Cost Gas Sensor Systems](https://doi.org/10.1109/TIM.2022.3198747).** *IEEE Transactions on Instrumentation and Measurement*, 2022. An automated, SI-traceable test rig that uses fractional factorial designs to calibrate sensor arrays efficiently.
