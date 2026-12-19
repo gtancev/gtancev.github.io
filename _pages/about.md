@@ -26,7 +26,7 @@ Outside of work, I pursue travel, photography, writing, and sports—activities 
 
 ## Research
 
-My work asks one question at five levels: under what conditions can intelligent systems operate reliably, with appropriately calibrated human oversight, in regulated and high-stakes environments? It started with machine-learning calibrated sensors in metrology and now spans the pharmaceutical value chain, from drug discovery and chemistry, manufacturing and controls (CMC) to manufacturing, supply and quality. Together, the five levels are the building blocks of a decision-ready operating model: trustworthy data, monitoring that notices failure, decisions that can be checked, an organization redesigned around them, and evidence that they work.
+My work asks one question at five levels: under what conditions can intelligent systems operate reliably, with appropriately calibrated human oversight, in regulated and high-stakes environments? It started with machine-learning calibrated sensors in measurement science and now spans the pharmaceutical value chain, from drug discovery and chemistry, manufacturing and controls (CMC) to manufacturing, supply and quality. Together, the five levels are the building blocks of a decision-ready operating model: trustworthy data, monitoring that notices failure, decisions that can be checked, an organization redesigned around them, and evidence that they work.
 
 ### 1. Measurement: when can a machine-made number be trusted?
 
