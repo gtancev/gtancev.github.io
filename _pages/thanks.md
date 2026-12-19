@@ -1,4 +1,5 @@
 ---
+sitemap: false
 title: Thank you
 subtitle: Your message was sent successfully.
 description: Duet is a beautiful Jekyll portfolio theme.
