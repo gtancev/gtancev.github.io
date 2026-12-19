@@ -14,19 +14,17 @@ redirect_from:
 
 ## Who am I?
 
-I received my PhD in engineering and have since worked across machine learning, reinforcement learning, lab automation, and **digital transformation in life sciences**, with a unifying interest in the conditions under which intelligent systems can operate reliably with appropriately calibrated human oversight in **regulated and high-stakes environments**. My work spans **pharmaceutical development**, **clinical research**, and **pharmaceutical manufacturing** alongside the practical application of **AI and machine learning**.
+I work on one problem: how organizations in regulated, high-stakes environments can reliably delegate decisions to intelligent systems. My work combines hands-on development of **AI and automation** with the design of the **operating models** around them, across **pharmaceutical development**, **clinical research** and **pharmaceutical manufacturing**.
+
+I approach a problem by looking past the individual technology to the decision it is meant to support: what has to be measured, what can go wrong, who remains accountable, and what the organization must be able to do for the decision to hold. This often means connecting disciplines that usually work apart, such as measurement science, machine learning, process engineering and quality.
 
 I studied chemical and bioengineering at **ETH Zurich** (BSc 2015, MSc 2017), completed an advanced degree in computer science with a major in machine intelligence at ETH Zurich (2023), and received my PhD in engineering from the **University of Portsmouth**. I have worked on process modeling and optimization and on data analytics in pharmaceutical manufacturing at **Novartis**, on medical device development and clinical data science at the **University Children's Hospital Basel**, and on measurement science and machine-learning calibration of sensor systems at the **Swiss Federal Institute of Metrology (METAS)**.
-
-What differentiates me is a **concept-builder mentality**: I enjoy synthesizing insights across disciplines, exposing constraints early, and architecting systems that scale rather than merely optimizing what already exists. I am deeply analytical, yet equally reflective—constantly examining whether data-driven approaches truly generate insight or simply add noise, and how technology choices shape long-term capability rather than short-term output.
-
-Colleagues describe me as curious, creative, and intellectually rigorous. I thrive in environments that value depth of thought, cross-functional collaboration, and the courage to rethink established workflows. My energy comes from turning ambiguity into clarity, and transforming promising ideas into practical, well-structured solutions.
 
 Outside of work, I pursue travel, photography, writing, and sports—activities that mirror my inclination to explore, observe, and understand the world from multiple angles.
 
 ## Research
 
-My work asks one question at five levels: under what conditions can intelligent systems operate reliably, with appropriately calibrated human oversight, in regulated and high-stakes environments? It started with machine-learning calibrated sensors in measurement science and now spans the pharmaceutical value chain, from drug discovery and chemistry, manufacturing and controls (CMC) to manufacturing, supply and quality. Together, the five levels are the building blocks of a decision-ready operating model: trustworthy data, monitoring that notices failure, decisions that can be checked, an organization redesigned around them, and evidence that they work.
+My research takes this question apart at five levels, each asking what it takes for a decision to be delegated with appropriately calibrated human oversight. It started with machine-learning calibrated sensors in measurement science and now spans the pharmaceutical value chain, from drug discovery through chemistry, manufacturing and controls to production, supply and quality. Together, the five levels are the building blocks of a decision-ready operating model: trustworthy data, monitoring that notices failure, decisions that can be checked, an organization redesigned around them, and evidence that they work.
 
 ### 1. Measurement: when can a machine-made number be trusted?
 
