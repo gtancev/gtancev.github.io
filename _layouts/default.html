@@ -23,11 +23,19 @@
 	<title>{% if page.url == "/" %}{{ site.data.settings.basic_settings.site_title }} – {{ site.tagline }}{% else %}{{ page.title }} – {{ site.data.settings.basic_settings.site_title }}{% endif %}</title>
 
 	<!-- SEO: description, canonical URL, Open Graph, Twitter card -->
-	{% seo title=false %}
-
+	{% capture seo_tags %}{% seo title=false %}{% endcapture %}
+	{% if page.url == "/about" %}
+	{{ seo_tags | split: '<script type="application/ld+json">' | first }}
+	<!-- Structured data: profile page about this person -->
+	<script type="application/ld+json">
+	{"@context": "https://schema.org", "@type": "ProfilePage", "url": "{{ page.url | absolute_url }}", "name": {{ page.title | jsonify }}, "dateModified": "{{ site.time | date_to_xmlschema }}", "mainEntity": {% include person-json.html %}}
+	</script>
+	{% else %}
+	{{ seo_tags }}
+	{% if page.url == "/" %}
 	<!-- Structured data: who this site is about -->
-	{% if page.url == "/" or page.url == "/about" %}
 	{% include person-schema.html %}
+	{% endif %}
 	{% endif %}
 
 	{% if site.data.settings.font_settings.font_embed %}
