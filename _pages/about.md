@@ -1,6 +1,6 @@
 ---
 title: Hello, I'm Georgi.
-subtitle: Designing decision-ready operating models for AI-enabled life sciences organizations
+subtitle: I design decision-ready operating models for AI-enabled organizations in health and the life sciences.
 description: >-
   Georgi Tancev, PhD, is a chemical engineer and machine learning researcher designing
   decision-ready operating models for AI-enabled life sciences organizations.
@@ -12,7 +12,7 @@ redirect_from:
   - /research
 ---
 
-## Who am I?
+## Background
 
 I work on one problem: how organizations in **health and the life sciences** can reliably delegate decisions to intelligent systems, from how medicines are developed and made, to how patients are treated, to how the air people breathe is measured. My work combines hands-on development of **AI and automation** with the design of the **operating models** around them, across **pharmaceutical development**, **clinical research**, **pharmaceutical manufacturing** and **environmental monitoring**.
 
