@@ -14,7 +14,7 @@ redirect_from:
 
 ## Background
 
-I work on one problem: how organizations in **health and the life sciences** can reliably delegate decisions to intelligent systems, from how medicines are developed and made, to how patients are treated, to how the air people breathe is measured. My work combines hands-on development of **AI and automation** with the design of the **operating models** around them, across **pharmaceutical development**, **clinical research**, **pharmaceutical manufacturing** and **environmental monitoring**.
+I work on one problem: how organizations in **health and the life sciences** can reliably delegate decisions to intelligent systems. Each such decision rests on a chain: a measurement that can be trusted, monitoring that notices when it degrades, a model that decides, an organization that acts on the result, and evidence that it delivers what was promised. My work combines hands-on development of **AI and automation** with the design of the **operating models** around them, and follows this chain from sensor to medicine.
 
 I approach a problem by looking past the individual technology to the decision it is meant to support: what has to be measured, what can go wrong, who remains accountable, and what the organization must be able to do for the decision to hold. This often means connecting disciplines that usually work apart, such as measurement science, machine learning, process engineering and quality.
 
