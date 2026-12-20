@@ -24,7 +24,7 @@ Outside of work, I pursue travel, photography, writing, and sports—activities 
 
 ## Research
 
-My research takes this question apart at five levels, each asking what it takes for a decision to be delegated with appropriately calibrated human oversight. It started with machine-learning calibrated sensors for air-quality monitoring, the measurements on which any assessment of air pollution and health depends, and now spans clinical research and the pharmaceutical value chain, from drug discovery through chemistry, manufacturing and controls to production, supply and quality. Together, the five levels are the building blocks of a decision-ready operating model: trustworthy data, monitoring that notices failure, decisions that can be checked, an organization redesigned around them, and evidence that they work.
+My research follows the chain link by link, at five levels, each asking what it takes for a decision to be delegated with appropriately calibrated human oversight. It started with machine-learning calibrated sensors for air-quality monitoring, the measurements on which any assessment of air pollution and health depends, and now spans clinical research and the pharmaceutical value chain, from drug discovery through chemistry, manufacturing and controls to production, supply and quality. Together, the five levels are the building blocks of a decision-ready operating model: trustworthy data, monitoring that notices failure, decisions that can be checked, an organization redesigned around them, and evidence that they work.
 
 ### 1. Measurement: when can a machine-made number be trusted?
 
