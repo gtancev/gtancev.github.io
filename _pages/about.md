@@ -16,11 +16,11 @@ redirect_from:
 
 I work on one problem: how organizations in **health and the life sciences** can reliably delegate decisions to intelligent systems. Each such decision rests on a chain:
 
-- **Measurement:** data that can be trusted.
-- **Monitoring:** checking the reliability of measurements and predictions over time.
-- **Decision:** what is derived from them, such as a production schedule, a control action or a treatment, and carried out by people, machines or automated systems.
-- **Organization:** an operating model that defines who decides what.
-- **Evidence:** proof that the claimed performance holds in practice.
+- Measurements must be trustworthy.
+- Their reliability, and that of the predictions built on them, must be monitored.
+- Decisions, such as a production schedule, a control action or a treatment, are carried out by people, machines or automated systems.
+- The organization must define who decides what.
+- Evidence must show that the claimed performance holds in practice.
 
 My work combines hands-on development of **AI and automation** with the design of the **operating models** around them, and follows this chain from sensor to medicine.
 
